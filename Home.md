@@ -4,7 +4,7 @@ Welcome to the EECS-3311-final-project wiki!
 
 ## Iteration 1 Architecture Sketch
 
-![Iteration_1_Architecture](https://user-images.githubusercontent.com/23109367/217418111-fa12b29e-9a96-426f-8512-0e86e1d77d8f.jpeg)
+![Iteration_1_Architecture (1)](https://user-images.githubusercontent.com/23109367/217569298-800d855b-23b0-4d17-b31f-edaf7c4fcd63.jpeg)
 
 ***
 
