@@ -4,7 +4,7 @@ Welcome to the EECS-3311-final-project wiki!
 
 ## Iteration 1 Architecture Sketch
 
-![Iteration_1_Architecture (1)](https://user-images.githubusercontent.com/23109367/217569298-800d855b-23b0-4d17-b31f-edaf7c4fcd63.jpeg)
+[Iteration 1 sketch](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iteration_1_Architecture.pdf)
 
 ***
 
@@ -33,7 +33,7 @@ Here is a list of the packages and source code files that constitute the applica
 
 ##  Iteration 1 Class diagram
 
-![Iteration_1_UML (1)](https://user-images.githubusercontent.com/23109367/217418575-ceea8d4f-b8a0-4416-9b76-6e6338dd432d.jpeg)
+[Iteration 1 class diagram](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iteration_1_UML.pdf)
 
 ***
 
