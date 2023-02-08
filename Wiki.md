@@ -1,5 +1,8 @@
 Welcome to the Inventory Management System wiki!
 
+This wiki contains information regarding our evolving design philosophy, planning documents and class/architectural diagrams.
+Please read on to get insight into our teams development process.
+
 ***
 
 ## Iteration 1 Architecture Sketch
