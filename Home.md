@@ -11,32 +11,23 @@ Welcome to the EECS-3311-final-project wiki!
 Here is a list of the packages and source code files that constitute the application thus far
 
 **application**
-
-  App.java
+  - App.java
 
 **logic**
-
-  ILogic.java
-
-  Logic.java
+  - ILogic.java
+  - Logic.java
 
 **display**
-
-  DisplayTable.java
+  - DisplayTable.java
 
 **persistence**
-
-  Database.java
-
-  DatabaseStub.java
+  - Database.java
+  - DatabaseStub.java
 
 **objects**
-
-  Filter.java
-
-  Product.java
-
-  ProductList.java
+  - Filter.java
+  - Product.java
+  - ProductList.java
 
 ***
 
