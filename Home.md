@@ -42,3 +42,5 @@ Here is a list of the packages and source code files that constitute the applica
 ### Display
 
 The Display class as it stands currently, at the end of iteration 1 is a standalone class. We made this choice in order to ensure that the  MVP would be delivered to client on schedule. We are currently devoting resources in order to research design patterns that may help us in implementing a more robust presentation layer capable of handling changes like extra features ect. An update to the design in this layer is in the works and will be the focus of the next iteration. Some patterns of consideration are MVC (Model View Controller) or MVVM (Model-View_ViewModel). Also the Display class knows no information about the Objects, Logic or Persistence. It interacts with Logic through the interface ILogic, thereby shielding it from any changes to the Logic. We are also considering segregating the interfaces to better adhere to ISP and SRP.
+
+[Iteration 0 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter0%20-%20Initial%20Planning.pdf)
