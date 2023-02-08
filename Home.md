@@ -46,3 +46,5 @@ The Display class as it stands currently, at the end of iteration 1 is a standal
 ## Other Documents
 
 [Iteration 0 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter0%20-%20Initial%20Planning.pdf)
+
+[Initial Design](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/MVP%20UML.pdf)
