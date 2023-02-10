@@ -62,4 +62,6 @@ Database design justification: The database interaction code is stored in the pe
 
 [Iteration 0 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter0%20-%20Initial%20Planning.pdf)
 
+[Iteration 1 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter1%20-%20Initial%20Planning.pdf)
+
 [Initial Design](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/MVP%20UML.pdf)
