@@ -1,4 +1,4 @@
-Welcome to the Inventory Management System wiki!
+Welcome to The Inventory Manager's wiki!
 
 This wiki contains information regarding our evolving design philosophy, planning documents and class/architectural diagrams.
 Please read on to get insight into our teams development process.
@@ -7,9 +7,20 @@ Please read on to get insight into our teams development process.
 
 ***
 
+## What is The Inventory Manager?
+
+The Inventory Manager (TIM) is an inventory management system design for a grocery store. It has the following main features.
+
+- See and manage the products currently in stock
+- Order new stock
+- A Point-of-Sale system to buy things
+
+
+***
+
 ## Iteration 2 Architecture Sketch
 
-[Iter2-Architecture](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter2-Architecture.png)
+![iter2-arch](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Architecture.png)
 
 ***
 
