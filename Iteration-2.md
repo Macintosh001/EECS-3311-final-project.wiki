@@ -21,6 +21,7 @@ The Inventory Manager (TIM) is an inventory management system design for a groce
 ## Architecture Sketch
 
 ![iter2-arch](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Architecture.png)
+<img src="https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Architecture.png" width="800" height="500" />
 
 ***
 ## The Design of Each Package
