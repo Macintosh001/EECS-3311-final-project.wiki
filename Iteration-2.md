@@ -45,23 +45,26 @@ This application has five main functions, each with their own separate logic cla
 
 Also, since the logic classes are responsible for validating the input from users, (For example, putting a word in a textbox that only accepts numbers), we have added `Validator` classes which do the validation, so that the same code isn't duplicated in each logic class. The same is done with the `TableEntryGenrator`. The purpose of the `TableEntryGenrator` is to act as an **adapter** between lists of domain objects, and arrays of strings used by a `JTable`.
 
-***
+### Persistence
 
-Iteration 2 UML Diagram
+![iter2-db](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Database.png)
 
-[Iter2-UML](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter2-UML.pdf)
+...db desctiption...
 
-***
+### Objects
 
-## Design Decisions
+![iter2-obj](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Objects.png)
 
+These are the domain objects for our application. They are all basically data classes of one sort. `Product`, `Orderable`, and `Coupon` all represent rows in their respective database tables. They are used to allow the business logic to communicate with the persistence/database. `FilterProduct` is an interesting class. It represents a generic range of values used to filter the product database. The persistence classes can use them to generate SQL queries. 
+
+`ErrorMsg` is just a wrapper around a string. A list of error messages can be passed to the `ErrorDialog` class, which displays the errors to the user. This greatly decreases code duplication and is a very cohesive and simple say to do error handling. Finally, the `Result` class is just a way to allow a function to return an object OR a list of errors depending on the input. It is helpful for input validation and many other functions in the code base.
 
 ## Other Documents
 
-[Iteration 0 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter0%20-%20Initial%20Planning.pdf)
+[Iteration 0 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter0/Iter0%20-%20Initial%20Planning.pdf)
 
-[Iteration 1 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter1%20-%20Planning_Doc.pdf)
+[Iteration 1 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/Iter1%20-%20Planning_Doc.pdf)
 
-[Iteration 2 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter2%20-%20Planning%20Document.pdf)
+[Iteration 2 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/Iter2%20-%20Planning%20Document.pdf)
 
-[Initial Design](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/MVP%20UML.pdf)
+[Initial Design](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/MVP%20UML.pdf)
