@@ -9,7 +9,7 @@ Please read on to get insight into our teams development process.
 
 ## Iteration 1 Architecture Sketch
 
-[Iteration 1 sketch](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iteration_1_Architecture.pdf)
+[Iteration 1 sketch](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/Iteration_1_Architecture.pdf)
 
 ***
 
@@ -38,7 +38,7 @@ Here is a list of the packages and source code files that constitute the applica
 
 ##  Iteration 1 Class diagram
 
-[Iteration 1 class diagram](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iteration_1_UML.pdf)
+[Iteration 1 class diagram](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/Iteration_1_UML.pdf)
 
 ***
 
@@ -60,8 +60,8 @@ Database design justification: The database interaction code is stored in the pe
 
 ## Other Documents
 
-[Iteration 0 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter0%20-%20Initial%20Planning.pdf)
+[Iteration 0 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/Iter0%20-%20Initial%20Planning.pdf)
 
-[Iteration 1 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/Iter1%20-%20Planning_Doc.pdf)
+[Iteration 1 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/Iter1%20-%20Planning_Doc.pdf)
 
-[Initial Design](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/MVP%20UML.pdf)
+[Initial Design](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/MVP%20UML.pdf)
