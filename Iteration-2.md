@@ -14,24 +14,60 @@ Please read on to get insight into our teams development process.
 ***
 
 Here is a list of the packages and source code files that constitute the application thus far
+
 **application**
   - App.java
+  - DBConnectionWindow.java
 
 **logic**
-  - ILogic.java
-  - Logic.java
+  - BarcodeValidator.java
+   - OrderLogic.java
+   - StockCheckingLogic.java
+     - StockManagingLogic.java
+   - SaleLogic.java
+   - CouponManagerLogic.java
 
 **display**
-  - DisplayTable.java
+  - Display.java
+    - LoginView.java
+    - ManagerView.java
+    - EmpployeeView.java
+    - AdminView.java
+    - OrderView.java
+      - PlaceOrderDialog.java
+      - RemoveOrderDialog.java
+      - UpdateShelfLifeDialog.java
+      - AddOrderDialog.java
+      - UpdatePriceDialog.java
+    - SaleView.java
+      - ApplyCouponDialog.java
+      - RemoveStockDialog.java
+      - ScanDialog.java
+      - ErrorDialog.java
+    - CouponManagerView.java
+      - AddCouponDialog.java
+      - RemoveCouponDialog.java
+      - UpdateCouponDialog.java
+    - StockManagingView.java
+    - StockCheckingView.java
+  
 
 **persistence**
-  - Database.java
-  - DatabaseStub.java
+  - DatabaseManager.java
+   - StubProductDatabase.java
+   - ProductPersistence.java
+   - StubOrderableDatabase.java
+   - OrderablePersistence.java
+   - StubCouponDatabase.java
+   - CouponPersistence.java
 
 **objects**
-  - Filter.java
+  - Result.java
+  - ErrorMsg.java
   - Product.java
-  - ProductList.java
+  - Orderable.java
+  - Product.java
+  - FilterProduct.java
 
 ***
 
