@@ -18,67 +18,32 @@ The Inventory Manager (TIM) is an inventory management system design for a groce
 
 ***
 
-## Iteration 2 Architecture Sketch
+## Architecture Sketch
 
 ![iter2-arch](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Architecture.png)
 
 ***
+## The Design of Each Package
 
-Here is a list of the packages and source code files that constitute the application thus far
+### Application
 
-**application**
-  - App.java
-  - DBConnectionWindow.java
+![iter2-app](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Application.png)
 
-**logic**
-  - BarcodeValidator.java
-   - OrderLogic.java
-   - StockCheckingLogic.java
-     - StockManagingLogic.java
-   - SaleLogic.java
-   - CouponManagerLogic.java
+The Application package simply houses the entry point for the application. It also has a class `DBConnectionWindow` to allow the user to enter the username and password for their local SQL database which is needed for operation.
 
-**display**
-  - Display.java
-    - LoginView.java
-    - ManagerView.java
-    - EmpployeeView.java
-    - AdminView.java
-    - OrderView.java
-      - PlaceOrderDialog.java
-      - RemoveOrderDialog.java
-      - UpdateShelfLifeDialog.java
-      - AddOrderDialog.java
-      - UpdatePriceDialog.java
-    - SaleView.java
-      - ApplyCouponDialog.java
-      - RemoveStockDialog.java
-      - ScanDialog.java
-      - ErrorDialog.java
-    - CouponManagerView.java
-      - AddCouponDialog.java
-      - RemoveCouponDialog.java
-      - UpdateCouponDialog.java
-    - StockManagingView.java
-    - StockCheckingView.java
-  
+### Display
 
-**persistence**
-  - DatabaseManager.java
-   - StubProductDatabase.java
-   - ProductPersistence.java
-   - StubOrderableDatabase.java
-   - OrderablePersistence.java
-   - StubCouponDatabase.java
-   - CouponPersistence.java
+![iter2-ui](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20UI.png)
 
-**objects**
-  - Result.java
-  - ErrorMsg.java
-  - Product.java
-  - Orderable.java
-  - Product.java
-  - FilterProduct.java
+...display class stuff...
+
+### Logic
+
+![iter2-logic](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/3311%20UML%20-%20Logic.png)
+
+This application has five main functions, each with their own separate logic class. This separation of concerns promotes low coupling and high cohesion within the logic classes. Each logic class has a corresponding "view" in the user interface. Also, since `StockManagingLogic` and `StockCheckingLogic` share a lot of behavior, the shared behavior is inherited from `StockCheckingLogic`. This obeys the Liskov Substitution Principle.
+
+Also, since the logic classes are responsible for validating the input from users, (For example, putting a word in a textbox that only accepts numbers), we have added `Validator` classes which do the validation, so that the same code isn't duplicated in each logic class. The same is done with the `TableEntryGenrator`. The purpose of the `TableEntryGenrator` is to act as an **adapter** between lists of domain objects, and arrays of strings used by a `JTable`.
 
 ***
 
