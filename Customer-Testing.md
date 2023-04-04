@@ -20,8 +20,27 @@
 -In the opened window, type the name of the product you want be removed
 
 
-### Adding a Price Modifier 
-<img src="https://user-images.githubusercontent.com/85583942/229652195-1fec229b-6a5c-46a3-aefc-b6ed8ad293b3.gif" width="550" height="350"/>
+### Adding and Removing Price Modifier 
+<img src="https://user-images.githubusercontent.com/85583942/229652195-1fec229b-6a5c-46a3-aefc-b6ed8ad293b3.gif" width="550" height="350"/>    <img src="https://user-images.githubusercontent.com/85583942/229652242-dc19c090-a412-41f5-9f3e-823120411160.gif" width="550" height="350"/>
 
-### Removing a Price Modifier
-<img src="https://user-images.githubusercontent.com/85583942/229652242-dc19c090-a412-41f5-9f3e-823120411160.gif" width="550" height="350"/>
+
+## Automation
+-Start the application
+
+-Click “Login as Manager”
+
+-Click “Automation”
+
+-Here in this window, We have three options:
+
+1. "Add Restock Task": Adds an automation task to the list
+2. "Remove Restock Task": Removes an automation task from the list
+3. "Update Restock Task": Modifies an existing automation task from the list
+
+-For Adding the restock task: We have to put "Name", "Minimum Quantity", "Restock Amount"
+
+-And then we press "Add Restock Task"
+
+-For Removing the restock task, we only have to put the name of the product in the "Name" section
+
+-For Updating the restock task, We have to put "Name", "Minimum Quantity", "Restock Amount" to modify the restock task
