@@ -4,6 +4,7 @@
 -Click “Login as Manager”
 
 -Click “Manage Modifiers”
+
 -In the current view you can add or remove modifiers
 
 -For adding a modifier, fill the information for:
