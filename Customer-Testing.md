@@ -21,8 +21,8 @@
 
 
 ### Adding and Removing Price Modifier 
-<img src="https://user-images.githubusercontent.com/85583942/229652195-1fec229b-6a5c-46a3-aefc-b6ed8ad293b3.gif" width="550" height="350"/> 
-<img src="https://user-images.githubusercontent.com/85583942/229652242-dc19c090-a412-41f5-9f3e-823120411160.gif" width="550" height="350"/>
+<img src="https://user-images.githubusercontent.com/85583942/229652195-1fec229b-6a5c-46a3-aefc-b6ed8ad293b3.gif" width="450" height="300"/> 
+<img src="https://user-images.githubusercontent.com/85583942/229652242-dc19c090-a412-41f5-9f3e-823120411160.gif" width="450" height="300"/>
 
 
 ## Automation
@@ -46,8 +46,7 @@
 
 -For Updating the restock task, We have to put "Name", "Minimum Quantity", and "Restock Amount" to modify the restock task
 
-<img src="https://user-images.githubusercontent.com/85583942/229658640-9f35cfd5-591b-4ba9-940b-ee29f3e671d7.gif" width="550" height="350"/> 
-<img src="https://user-images.githubusercontent.com/85583942/229658646-5e37c177-534e-47f1-b138-b1641fc75cc0.gif" width="550" height="350"/> 
+<img src="https://user-images.githubusercontent.com/85583942/229658640-9f35cfd5-591b-4ba9-940b-ee29f3e671d7.gif" width="450" height="300"/> <img src="https://user-images.githubusercontent.com/85583942/229658646-5e37c177-534e-47f1-b138-b1641fc75cc0.gif" width="450" height="300"/>  
 
 
 
