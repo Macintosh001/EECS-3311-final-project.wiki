@@ -7,13 +7,24 @@ Please read on to get insight into our teams development process.
 
 ***
 
-## What is The Inventory Manager?
+## Feature List
 
 The Inventory Manager (TIM) is an inventory management system design for a grocery store. It has the following main features.
 
-- See and manage the products currently in stock
-- Order new stock
-- A Point-of-Sale system to buy things
+- Keep track of items in stock with information about:
+    - Name
+    - Price
+    - Quantity
+    - Expiry Date
+- Filter the list of items in stock for easy searching
+- See a list of what items can be ordered
+- Add/remove/update the list of items that can be ordered
+- Order new items to be added to the stock
+- Add sales/markups that temporarily modify the price of an item
+- Automate the restocking process
+- Built-in Point-of-Sale system
+- Add coupons that can be used in the POS system
+
 
 
 ***
