@@ -81,4 +81,6 @@ These are the domain objects for our application. They are all basically data cl
 
 [Iteration 2 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter2/Iter2%20-%20Planning%20Document.pdf)
 
+[Iteration 3 Planning Document](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter3/Iter3%20-%20Planning%20Document.pdf)
+
 [Initial Design](https://github.com/Macintosh001/EECS-3311-final-project/blob/main/docs/iter1/MVP%20UML.pdf)
